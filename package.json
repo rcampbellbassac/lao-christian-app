@@ -44,7 +44,7 @@
     "@fortawesome/vue-fontawesome": "^3.3.3",
     "@tailwindcss/vite": "^4.3.5",
     "dompurify": "^3.5.2",
-    "html-to-image": "^1.11.13",
+    "html-to-image": "^2.2.4",
     "jszip": "^3.10.2",
     "localforage": "^1.10.0",
     "pinia": "^4.1.1",
