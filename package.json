@@ -36,7 +36,7 @@
   "dependencies": {
     "@fontsource-variable/noto-sans-lao": "^5.3.1",
     "@fontsource-variable/noto-sans-lao-looped": "^5.3.1",
-    "@fontsource-variable/noto-serif-lao": "^5.3.1",
+    "@fontsource-variable/noto-serif-lao": "^6.0.0",
     "@fontsource/phetsarath": "^5.3.1",
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
